@@ -1,6 +1,6 @@
 ---
 name: sigmaos-blockly-maintenance
-description: Maintain SigmaOS-blockly (system): blockly platform GUI toolkit component
+description: "Maintain SigmaOS-blockly (system): blockly platform GUI toolkit component"
 ---
 
 # SigmaOS-blockly Maintenance & Parity Skill
