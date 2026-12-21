@@ -7,7 +7,7 @@ description = "blockly multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-blockly"]
 depends_on = []
 
 [maturity]
