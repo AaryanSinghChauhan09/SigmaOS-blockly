@@ -3,7 +3,7 @@ name = "SigmaOS-blockly"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "blockly platform GUI toolkit component"
+description = "blockly multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
