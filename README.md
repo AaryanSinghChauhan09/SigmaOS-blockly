@@ -1,6 +1,6 @@
 # SigmaOS-blockly
 
-- **Description:** blockly platform GUI toolkit component
+- **Description:** blockly multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~617 non-empty LOC
 - **Tests:** `tests/` present
